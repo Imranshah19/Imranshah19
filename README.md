@@ -30,7 +30,7 @@ Today I build **production-grade HR technology**. Most HR software is built by e
 
 | Project | Description | Proof |
 |---|---|---|
-| **NEXA HR** | Enterprise HRMS — payroll, attendance, recruitment, performance | ✅ 116 tests passing |
+| **NEXA HR** | Enterprise HRMS — payroll, attendance, recruitment, performance | ✅ 20+ modules, 10 AI agents |
 | **NEXA HR Agents** | 10-skill AI agent suite (Agent Factory pattern) | ✅ 35/35 evals passing |
 | **AI-HRM-UAE** | UAE labour-law automation — WPS, gratuity, MOHRE | ✅ 39/39 WPS tests |
 | **SSMS** | Multi-tenant school management SaaS | ✅ 4 phases shipped |
